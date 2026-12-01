@@ -1,0 +1,464 @@
+[
+  {
+    "name": "Bhojpur",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dhankuta",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Ilam",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Jhapa",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Khotang",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Morang",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Okhaldhunga",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Panchthar",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Sankhuwasabha",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Solukhumbu",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Sunsari",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Taplejung",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Terhathum",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Udayapur",
+    "province": "Koshi",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Bara",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dhanusha",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Mahottari",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Parsa",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Rautahat",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Saptari",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Sarlahi",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Siraha",
+    "province": "Madhesh",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Bhaktapur",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Chitwan",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dhading",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dolakha",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kathmandu",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kavrepalanchok",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Lalitpur",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Makwanpur",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Nuwakot",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Ramechhap",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Rasuwa",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Sindhuli",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Sindhupalchok",
+    "province": "Bagmati",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Baglung",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Gorkha",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kaski",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Lamjung",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Manang",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Mustang",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Myagdi",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Nawalpur",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Parbat",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Syangja",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Tanahun",
+    "province": "Gandaki",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Arghakhanchi",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Banke",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Bardiya",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dang",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Gulmi",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kapilvastu",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Parasi",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Palpa",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Pyuthan",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Rolpa",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Rukum East",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Rupandehi",
+    "province": "Lumbini",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dailekh",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dolpa",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Humla",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Jajarkot",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Jumla",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kalikot",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Mugu",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Rukum West",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Salyan",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Surkhet",
+    "province": "Karnali",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Achham",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Baitadi",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Bajhang",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Bajura",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Dadeldhura",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Darchula",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Doti",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kailali",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  },
+  {
+    "name": "Kanchanpur",
+    "province": "Sudurpashchim",
+    "population2021": null,
+    "geometry": "not-included"
+  }
+]

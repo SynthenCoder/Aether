@@ -1,0 +1,4 @@
+{"_note":"Census totals in millions (CBS/NSO). 2021 = NSO National Population and Housing Census 2021.",
+"census":[[1952,8.26],[1961,9.41],[1971,11.56],[1981,15.02],[1991,18.49],[2001,23.15],[2011,26.49],[2021,29.16]],
+"national2021":{"total":29164578,"densityKm2":198,"areaKm2":147516,"growthPct":0.92,"femalePct":51.1,"lifeExpectancyApprox":70,"tfrNDHS2022":2.1},
+"belts":[{"name":"Mountain","share":0.061,"label":"≈1.8M","approx":true},{"name":"Hill","share":0.403,"label":"≈11.8M","approx":true},{"name":"Terai","share":0.536,"label":"≈15.6M","approx":true}]}
