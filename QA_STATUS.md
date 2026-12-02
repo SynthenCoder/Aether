@@ -32,3 +32,8 @@ Do not treat the application as production-verified until these checks have been
 ## Credits and lighting polish
 
 - Syntax check passes. Not run: install, build, vitest, browser. Verify the intro credits layout on small screens, bloom/exposure on the map chapters after the added lights, and frame rate.
+
+## Data accuracy, sharing and presentation update
+
+- Executed with `tsx` (outside vitest): district/province/national sums, district counts per province, sample-marker consistency, projection values, chapter content checks and narration length; all pass. Syntax check passes for all new and edited files.
+- Not run: install, build, vitest, browser. Please check in a browser: canvas score card and Web Share (works on HTTPS or localhost; desktop browsers may fall back to download), fullscreen and Esc handling in presentation mode, speech-synthesis voices, caption position against the counters on small screens, and the district explorer layout with three controls.

@@ -14,6 +14,7 @@ import sources from '../data/sources.json';
 import DistrictExplorer from '../components/DistrictExplorer';
 import ChapterPanel from '../components/ChapterPanel';
 import Overlays, {Toolbar} from '../components/Overlays';
+import Captions from '../components/Captions';
 import {ACCENTS} from '../animations/ChapterExtras';
 export default function Presentation() {
   const {chapter, mode, year, started, refs, set, goTo} = useStore(), fl = useRef<HTMLDivElement>(null), first = useRef(true);
@@ -30,7 +31,7 @@ export default function Presentation() {
     <div className="credits" aria-label="Credits"><span className="c-label">Directed by</span><b className="c-name">Bhattarai Sarthak</b><span className="c-rule" aria-hidden="true" /><span className="c-label">Assisted by</span><div className="c-team">{['Lulia','Noha','Nikita','Aashish'].map((n) => <span key={n}>{n}</span>)}</div></div></div>);
   const cur = c.control ? String(c.control.key === 'mode' ? mode : year) : '';
   return (<>
-    <div className="grain" aria-hidden="true" /><div className="progress" aria-hidden="true" style={{width: chapter / (CHAPTERS.length - 1) * 100 + '%'}} /><div className="flash" ref={fl} /><ChapterTitle /><Toolbar /><Overlays /><MinimalLabels /><InteractiveLegend /><Navigation />
+    <div className="grain" aria-hidden="true" /><div className="progress" aria-hidden="true" style={{width: chapter / (CHAPTERS.length - 1) * 100 + '%'}} /><div className="flash" ref={fl} /><ChapterTitle /><Toolbar /><Overlays /><Captions /><MinimalLabels /><InteractiveLegend /><Navigation />
     {chapter === 2 && <div className="hud district-launch"><button onClick={() => setDistrictsOpen(true)}>Explore all 77 districts ↗</button></div>}
     {districtsOpen && <DistrictExplorer onClose={() => setDistrictsOpen(false)} />}
     {c.control && <div className="hud ctl">{c.control.options.map(([k, l]) => <button key={k} className={String(k) === cur ? 'on' : ''} onClick={() => { click(); set(c.control!.key === 'mode' ? {mode: String(k)} : {year: +k}); }}>{l}</button>)}</div>}

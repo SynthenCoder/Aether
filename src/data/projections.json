@@ -1,1 +1,12 @@
-{"unWpp2024MediumApproxMillion":{"2030":32,"2050":34},"blend":{"2021":0,"2030":0.4,"2050":1},"note":"Approximate; verify against UN WPP 2024. Pyramid shapes are illustrative."}
+{
+ "unWpp2024MediumApproxMillion": {
+  "2030": 30.5,
+  "2050": 34.6
+ },
+ "blend": {
+  "2021": 0,
+  "2030": 0.4,
+  "2050": 1
+ },
+ "note": "UN WPP 2024 medium variant (July 2024 revision): 30.51M in 2030 and 34.64M in 2050. UN estimates use their own base and differ from the 2021 census count (29.16M). Pyramid shapes are illustrative."
+}
