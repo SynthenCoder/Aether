@@ -1,3 +1,4 @@
+import {useQuality} from '../app/quality';
 import {ReactNode, useLayoutEffect, useMemo, useRef} from 'react';
 import {useFrame} from '@react-three/fiber';
 import {Html, Line} from '@react-three/drei';
@@ -15,7 +16,7 @@ export default function NepalMap({show = true, children, showCities = true, show
     const e = new THREE.ExtrudeGeometry(s, {depth: 0.16, bevelEnabled: false}); e.rotateX(-Math.PI / 2); return e;
   }, []);
   const outline = useMemo(() => [...POLY, POLY[0]].map(([lo, la]) => new THREE.Vector3(...surfaceProj(lo, la, 0.045))), []);
-  const terrain = useMemo(() => createNepalTerrain(), []);
+  const quality = useQuality(), terrain = useMemo(() => createNepalTerrain(quality === 'low' ? 0.05 : 0.03), [quality]);
   const countryLabel = surfaceProj(84.1, 28.35, 0.07);
 
   useLayoutEffect(() => () => { geo.dispose(); terrain.dispose(); terrainMaterial.dispose(); }, [geo, terrain, terrainMaterial]);

@@ -13,7 +13,7 @@ export async function shareScore(score: number, total: number, accent: string): 
   sp('0px'); g.fillStyle = '#fff'; g.font = `200 100px ${font}`; g.fillText(`${score} / ${total}`, cx, cy + 34);
   sp('6px'); g.fillStyle = '#9fb3c8'; g.font = `400 20px ${font}`; g.fillText('QUIZ SCORE', cx, cy + 78);
   sp('5px'); g.fillStyle = '#c8a24f'; g.font = `300 26px ${font}`; g.fillText('DIRECTED BY BHATTARAI SARTHAK', cx, 548);
-  sp('4px'); g.fillStyle = '#dbe6f5'; g.font = `300 18px ${font}`; g.fillText('ASSISTED BY LULIA · NOHA · NIKITA · AASHISH', cx, 584);
+  sp('4px'); g.fillStyle = '#dbe6f5'; g.font = `300 18px ${font}`; g.fillText('ASSISTED BY LULIIA · NOHA · NIKITA · AASHISH', cx, 584);
   const blob = await new Promise<Blob | null>((res) => c.toBlob(res, 'image/png')); if (!blob) return 'failed';
   const file = new File([blob], 'nepal-atlas-score.png', {type: 'image/png'}), text = `I scored ${score}/${total} on the Nepal demographic atlas quiz.`, nav = navigator as any;
   try { if (nav.canShare?.({files: [file]})) { await nav.share({files: [file], text, title: 'Nepal · Demographic Atlas'}); return 'shared'; } }

@@ -1,3 +1,6 @@
+/** Chapter numbers that have a recorded file at /audio/narration/chNN.mp3. Empty by default: add a number here after adding its recording. */
+export const RECORDED: number[] = [];
+
 /** One short narration line per chapter (index 0 = prologue). Figures repeat values already cited in the chapter data. */
 export const NARRATION: string[] = [
   'Welcome to Nepal’s demographic story: fifteen chapters on where people live, who they are, and how their lives are changing.',

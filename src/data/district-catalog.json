@@ -3,469 +3,623 @@
     "name": "Bhojpur",
     "province": "Koshi",
     "population2021": 157923,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 98.12,
+    "density": 105
   },
   {
     "name": "Dhankuta",
     "province": "Koshi",
     "population2021": 150599,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.16,
+    "density": 169
   },
   {
     "name": "Ilam",
     "province": "Koshi",
     "population2021": 279534,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 99.52,
+    "density": 164
   },
   {
     "name": "Jhapa",
     "province": "Koshi",
     "population2021": 998054,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 92.1,
+    "density": 621
   },
   {
     "name": "Khotang",
     "province": "Koshi",
     "population2021": 175298,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 97.72,
+    "density": 110
   },
   {
     "name": "Morang",
     "province": "Koshi",
     "population2021": 1148156,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 94.39,
+    "density": 619
   },
   {
     "name": "Okhaldhunga",
     "province": "Koshi",
     "population2021": 139552,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 95.25,
+    "density": 130
   },
   {
     "name": "Panchthar",
     "province": "Koshi",
     "population2021": 172400,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 98.81,
+    "density": 139
   },
   {
     "name": "Sankhuwasabha",
     "province": "Koshi",
     "population2021": 158041,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 101.42,
+    "density": 45
   },
   {
     "name": "Solukhumbu",
     "province": "Koshi",
     "population2021": 104851,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 101.23,
+    "density": 32
   },
   {
     "name": "Sunsari",
     "province": "Koshi",
     "population2021": 926962,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 93.95,
+    "density": 737
   },
   {
     "name": "Taplejung",
     "province": "Koshi",
     "population2021": 120590,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 101.6,
+    "density": 33
   },
   {
     "name": "Terhathum",
     "province": "Koshi",
     "population2021": 88731,
     "geometry": "not-included",
-    "censusTableName": "Tehrathum"
+    "censusTableName": "Tehrathum",
+    "sexRatio": 96.52,
+    "density": 131
   },
   {
     "name": "Udayapur",
     "province": "Koshi",
     "population2021": 340721,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 92.52,
+    "density": 165
   },
   {
     "name": "Bara",
     "province": "Madhesh",
     "population2021": 763137,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 104.4,
+    "density": 641
   },
   {
     "name": "Dhanusha",
     "province": "Madhesh",
     "population2021": 867747,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 98.18,
+    "density": 735
   },
   {
     "name": "Mahottari",
     "province": "Madhesh",
     "population2021": 706994,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 97.58,
+    "density": 706
   },
   {
     "name": "Parsa",
     "province": "Madhesh",
     "population2021": 654471,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 106.99,
+    "density": 484
   },
   {
     "name": "Rautahat",
     "province": "Madhesh",
     "population2021": 813573,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 100.8,
+    "density": 723
   },
   {
     "name": "Saptari",
     "province": "Madhesh",
     "population2021": 706255,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 99.01,
+    "density": 518
   },
   {
     "name": "Sarlahi",
     "province": "Madhesh",
     "population2021": 862470,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 101.82,
+    "density": 685
   },
   {
     "name": "Siraha",
     "province": "Madhesh",
     "population2021": 739953,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.68,
+    "density": 623
   },
   {
     "name": "Bhaktapur",
     "province": "Bagmati",
     "population2021": 432132,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 102.2,
+    "density": 3631
   },
   {
     "name": "Chitwan",
     "province": "Bagmati",
     "population2021": 719859,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 95.58,
+    "density": 325
   },
   {
     "name": "Dhading",
     "province": "Bagmati",
     "population2021": 325710,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 95.43,
+    "density": 169
   },
   {
     "name": "Dolakha",
     "province": "Bagmati",
     "population2021": 172767,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 94.02,
+    "density": 79
   },
   {
     "name": "Kathmandu",
     "province": "Bagmati",
     "population2021": 2041587,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 102.97,
+    "density": 5169
   },
   {
     "name": "Kavrepalanchok",
     "province": "Bagmati",
     "population2021": 364039,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.64,
+    "density": 261
   },
   {
     "name": "Lalitpur",
     "province": "Bagmati",
     "population2021": 551667,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 100.95,
+    "density": 1433
   },
   {
     "name": "Makwanpur",
     "province": "Bagmati",
     "population2021": 466073,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 100.67,
+    "density": 192
   },
   {
     "name": "Nuwakot",
     "province": "Bagmati",
     "population2021": 263391,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 95.99,
+    "density": 235
   },
   {
     "name": "Ramechhap",
     "province": "Bagmati",
     "population2021": 170302,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 90.33,
+    "density": 110
   },
   {
     "name": "Rasuwa",
     "province": "Bagmati",
     "population2021": 46689,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 106.1,
+    "density": 30
   },
   {
     "name": "Sindhuli",
     "province": "Bagmati",
     "population2021": 300026,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.15,
+    "density": 120
   },
   {
     "name": "Sindhupalchok",
     "province": "Bagmati",
     "population2021": 262624,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.84,
+    "density": 103
   },
   {
     "name": "Baglung",
     "province": "Gandaki",
     "population2021": 249211,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 87.35,
+    "density": 140
   },
   {
     "name": "Gorkha",
     "province": "Gandaki",
     "population2021": 251027,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 88.92,
+    "density": 70
   },
   {
     "name": "Kaski",
     "province": "Gandaki",
     "population2021": 600051,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 95.29,
+    "density": 297
   },
   {
     "name": "Lamjung",
     "province": "Gandaki",
     "population2021": 155852,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 90.59,
+    "density": 92
   },
   {
     "name": "Manang",
     "province": "Gandaki",
     "population2021": 5658,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 129.44,
+    "density": 3
   },
   {
     "name": "Mustang",
     "province": "Gandaki",
     "population2021": 14452,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 121.72,
+    "density": 4
   },
   {
     "name": "Myagdi",
     "province": "Gandaki",
     "population2021": 107033,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 95.03,
+    "density": 47
   },
   {
     "name": "Nawalpur",
     "province": "Gandaki",
     "population2021": 378079,
     "geometry": "not-included",
-    "censusTableName": "Nawalparasi (East)"
+    "censusTableName": "Nawalparasi (East)",
+    "sexRatio": 88.86,
+    "density": 265
   },
   {
     "name": "Parbat",
     "province": "Gandaki",
     "population2021": 130887,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 89.12,
+    "density": 265
   },
   {
     "name": "Syangja",
     "province": "Gandaki",
     "population2021": 253024,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 85.57,
+    "density": 217
   },
   {
     "name": "Tanahun",
     "province": "Gandaki",
     "population2021": 321153,
     "geometry": "not-included",
-    "censusTableName": "Tanahu"
+    "censusTableName": "Tanahu",
+    "sexRatio": 87.74,
+    "density": 208
   },
   {
     "name": "Arghakhanchi",
     "province": "Lumbini",
     "population2021": 177086,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 83.67,
+    "density": 148
   },
   {
     "name": "Banke",
     "province": "Lumbini",
     "population2021": 603194,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.83,
+    "density": 258
   },
   {
     "name": "Bardiya",
     "province": "Lumbini",
     "population2021": 459900,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 89.15,
+    "density": 227
   },
   {
     "name": "Dang",
     "province": "Lumbini",
     "population2021": 674993,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 90.45,
+    "density": 228
   },
   {
     "name": "Gulmi",
     "province": "Lumbini",
     "population2021": 246494,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 83.31,
+    "density": 215
   },
   {
     "name": "Kapilvastu",
     "province": "Lumbini",
     "population2021": 682961,
     "geometry": "not-included",
-    "censusTableName": "Kapilbastu"
+    "censusTableName": "Kapilbastu",
+    "sexRatio": 96.1,
+    "density": 393
   },
   {
     "name": "Parasi",
     "province": "Lumbini",
     "population2021": 386868,
     "geometry": "not-included",
-    "censusTableName": "Nawalparasi (West)"
+    "censusTableName": "Nawalparasi (West)",
+    "sexRatio": 94.71,
+    "density": 527
   },
   {
     "name": "Palpa",
     "province": "Lumbini",
     "population2021": 245027,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 85.25,
+    "density": 178
   },
   {
     "name": "Pyuthan",
     "province": "Lumbini",
     "population2021": 232019,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 81.43,
+    "density": 177
   },
   {
     "name": "Rolpa",
     "province": "Lumbini",
     "population2021": 234793,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 87.95,
+    "density": 125
   },
   {
     "name": "Rukum East",
     "province": "Lumbini",
     "population2021": 56786,
     "geometry": "not-included",
-    "censusTableName": "Rukum (East)"
+    "censusTableName": "Rukum (East)",
+    "sexRatio": 94.01,
+    "density": 34
   },
   {
     "name": "Rupandehi",
     "province": "Lumbini",
     "population2021": 1121957,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 96.33,
+    "density": 825
   },
   {
     "name": "Dailekh",
     "province": "Karnali",
     "population2021": 252313,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 91.82,
+    "density": 168
   },
   {
     "name": "Dolpa",
     "province": "Karnali",
     "population2021": 42774,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 99.85,
+    "density": 5
   },
   {
     "name": "Humla",
     "province": "Karnali",
     "population2021": 55394,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 101.37,
+    "density": 10
   },
   {
     "name": "Jajarkot",
     "province": "Karnali",
     "population2021": 189360,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 98.71,
+    "density": 85
   },
   {
     "name": "Jumla",
     "province": "Karnali",
     "population2021": 118349,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 100.18,
+    "density": 47
   },
   {
     "name": "Kalikot",
     "province": "Karnali",
     "population2021": 145292,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 98.9,
+    "density": 83
   },
   {
     "name": "Mugu",
     "province": "Karnali",
     "population2021": 64549,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 100.66,
+    "density": 18
   },
   {
     "name": "Rukum West",
     "province": "Karnali",
     "population2021": 166740,
     "geometry": "not-included",
-    "censusTableName": "Rukum (West)"
+    "censusTableName": "Rukum (West)",
+    "sexRatio": 94.68,
+    "density": 137
   },
   {
     "name": "Salyan",
     "province": "Karnali",
     "population2021": 238515,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 93.08,
+    "density": 163
   },
   {
     "name": "Surkhet",
     "province": "Karnali",
     "population2021": 415126,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 92.74,
+    "density": 169
   },
   {
     "name": "Achham",
     "province": "Sudurpashchim",
     "population2021": 228852,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 85.26,
+    "density": 136
   },
   {
     "name": "Baitadi",
     "province": "Sudurpashchim",
     "population2021": 242157,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 88.75,
+    "density": 159
   },
   {
     "name": "Bajhang",
     "province": "Sudurpashchim",
     "population2021": 189085,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 87.93,
+    "density": 55
   },
   {
     "name": "Bajura",
     "province": "Sudurpashchim",
     "population2021": 138523,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 93.87,
+    "density": 63
   },
   {
     "name": "Dadeldhura",
     "province": "Sudurpashchim",
     "population2021": 139602,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 89.4,
+    "density": 91
   },
   {
     "name": "Darchula",
     "province": "Sudurpashchim",
     "population2021": 133310,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 93.52,
+    "density": 57
   },
   {
     "name": "Doti",
     "province": "Sudurpashchim",
     "population2021": 204831,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 84.16,
+    "density": 101
   },
   {
     "name": "Kailali",
     "province": "Sudurpashchim",
     "population2021": 904666,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 91.99,
+    "density": 280
   },
   {
     "name": "Kanchanpur",
     "province": "Sudurpashchim",
     "population2021": 513757,
-    "geometry": "not-included"
+    "geometry": "not-included",
+    "sexRatio": 88.14,
+    "density": 319
   }
 ]

@@ -1,0 +1,34 @@
+{
+ "absentees": {
+  "2001": 762181,
+  "2011": 1921494,
+  "2021": 2190592
+ },
+ "sex2021": {
+  "male": 1799675,
+  "female": 390917
+ },
+ "sex2011": {
+  "malePct": 87.6,
+  "femalePct": 12.4
+ },
+ "destinations2021Pct": {
+  "Middle East": 36.7,
+  "India": 34.0,
+  "ASEAN incl. Malaysia": 9.1,
+  "Other Asian countries": 5.7
+ },
+ "destinationsNote": "India 34% is reported in two independent summaries of the 2021 census; the Middle East, ASEAN and other-Asia shares come from a researcher's summary of NSO tables. Confirm against NSO Table 19 before formal use. 'Other / unspecified' is the computed remainder.",
+ "placeOfBirth2021": {
+  "Same local unit": 20117395,
+  "Other local unit, same district": 2612713,
+  "Other district": 5690225,
+  "Other country": 734663
+ },
+ "totalExcludingAbsentees": 29164578,
+ "totalIncludingAbsentees": 31355170,
+ "sources": [
+  "NSO Census 2021 national report and household tables (Table 17–19 absent population)",
+  "citypopulation.de reproduction of CBS 2021 place-of-birth table"
+ ]
+}

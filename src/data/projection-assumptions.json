@@ -1,0 +1,36 @@
+{
+ "source": "UN DESA Population Division, World Population Prospects 2024 revision, medium variant",
+ "retrieved": "via populationpyramid.net and Worldometer reproductions of the UN data, 2026",
+ "totalsMillion": {
+  "2030": 30.51,
+  "2035": 31.8,
+  "2050": 34.64,
+  "2100": 31.83
+ },
+ "tfr": {
+  "2023": 1.98,
+  "2030": 1.86,
+  "2035": 1.81,
+  "2050": 1.73
+ },
+ "ageShare": {
+  "2030": {
+   "0-14": 26.0,
+   "65+": 7.1
+  },
+  "2048": {
+   "0-14": 20.0,
+   "65+": 10.5
+  }
+ },
+ "unUrbanShare": {
+  "2030": 27.6,
+  "2050": 39.0
+ },
+ "caveats": [
+  "The medium variant assumes fertility keeps declining gradually (about 1.7 births per woman by 2050) and does not model migration shocks.",
+  "UN estimates start from their own base year and differ from the 2021 census count (29.16M) and from NSO’s municipality-based urban share (66%).",
+  "UN urban shares use a different definition from NSO’s administrative municipalities, so the two are not comparable.",
+  "Projections are scenarios, not forecasts; the 3D pyramid for 2030 and 2050 is an illustrative blend, not a UN age-sex table."
+ ]
+}

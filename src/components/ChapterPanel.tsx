@@ -5,6 +5,7 @@ import {useStore} from '../app/store';
 import {click, pulse} from '../audio/SoundEffects';
 import {ACCENTS} from '../animations/ChapterExtras';
 import {shareScore} from './ShareScore';
+import {CHAPTER_LINKS, LINKS} from '../data/links';
 const fmt = (v: number, dec = 1, unit = '') => v.toFixed(dec) + (unit === 'M' ? 'M' : unit === '%' ? '%' : unit ? ' ' + unit : '');
 /** Two click-to-open cards per chapter: a chart and a one-question quiz. While the quiz is unanswered, the chart and headline data are blurred. */
 export default function ChapterPanel() {
@@ -13,6 +14,8 @@ export default function ChapterPanel() {
   useEffect(() => { setShowChart(false); setShowQuiz(false); setPick(null); setShared(''); }, [ch]);
   useEffect(() => { setGrown(false); if (!showChart) return; const t = window.setTimeout(() => setGrown(true), 80); return () => window.clearTimeout(t); }, [showChart, ch]);
   const blur = showQuiz && pick === null;
+  const open = showChart || showQuiz;
+  useEffect(() => { document.body.classList.toggle('cards-open', open); return () => document.body.classList.remove('cards-open'); }, [open]);
   useEffect(() => { document.body.classList.toggle('quiz-blur', blur); return () => document.body.classList.remove('quiz-blur'); }, [blur]);
   if (!ex) return null;
   const score = Object.values(answers).filter(Boolean).length, total = Object.keys(EXTRAS).length, q = ex.quiz;
@@ -28,6 +31,7 @@ export default function ChapterPanel() {
           <p className="chart-title">{ex.barsTitle}</p>
           <div className="bars">{ex.bars.map((b) => <div className="bar" key={b.label}><span className="bl">{b.label}</span><div className="track"><i style={{width: grown ? Math.min(100, b.value / b.max * 100) + '%' : '0%'}} /></div><span className="bv">{fmt(b.value, b.dec, b.unit)}</span></div>)}</div>
           <p className="src">{ex.barsNote}{c.source ? ' · ' + c.source : ''}</p>
+          {CHAPTER_LINKS[ch] && <p className="src links"><b>Source links</b> {CHAPTER_LINKS[ch].map((k) => <a key={k} href={LINKS[k].url} target="_blank" rel="noopener noreferrer">{LINKS[k].label} ↗</a>)}</p>}
         </div>
         {blur && <p className="veil">Answer the quiz to reveal the data</p>}
       </section>}

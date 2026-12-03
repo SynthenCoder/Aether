@@ -1,0 +1,65 @@
+{
+ "provinces": [
+  {
+   "name": "Koshi",
+   "sexRatio": 95.02,
+   "density": 192
+  },
+  {
+   "name": "Madhesh",
+   "sexRatio": 100.55,
+   "density": 633
+  },
+  {
+   "name": "Bagmati",
+   "sexRatio": 99.36,
+   "density": 301
+  },
+  {
+   "name": "Gandaki",
+   "sexRatio": 90.37,
+   "density": 115
+  },
+  {
+   "name": "Lumbini",
+   "sexRatio": 92.01,
+   "density": 230
+  },
+  {
+   "name": "Karnali",
+   "sexRatio": 95.27,
+   "density": 60
+  },
+  {
+   "name": "Sudurpashchim",
+   "sexRatio": 89.51,
+   "density": 138
+  }
+ ],
+ "national": {
+  "sexRatio": 95.59,
+  "density": 198,
+  "areaKm2": 147181
+ },
+ "belts": [
+  {
+   "name": "Mountain",
+   "pop": 1772948,
+   "share": 6.08,
+   "density": 34
+  },
+  {
+   "name": "Hill",
+   "pop": 11757624,
+   "share": 40.31,
+   "density": 192
+  },
+  {
+   "name": "Terai",
+   "pop": 15634006,
+   "share": 53.61,
+   "density": 460
+  }
+ ],
+ "source": "NSO Census 2021 national report tables (province, ecological belt)"
+}

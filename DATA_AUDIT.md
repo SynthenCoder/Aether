@@ -6,7 +6,7 @@ This document distinguishes inherited datasets from newly added conceptual chapt
 |---|---|---|---|
 | 01 | Nepal: The Introduction | Inherited national indicators and overview scene | Verified in the audit pass below (population, density 198, growth 0.92%, 7 provinces, 77 districts) |
 | 02 | Geography & Population Distribution | Existing stylised terrain, belt controls, province/district explorer | Official boundary GeoJSON/TopoJSON and DEM. District populations are now included and verified; district density and growth are not yet included |
-| 03 | The People of Nepal | Inherited schematic age pyramid; pink/blue key retained | Official age-by-sex counts for the remaining age bands. Broad groups (27.83 / 61.96 / 10.21%) are verified; the first five bands differ from the published values by up to 0.3 points |
+| 03 | The People of Nepal | Inherited schematic age pyramid; pink/blue key retained | Official age-by-sex counts for the remaining age bands. Broad groups (27.83 / 61.96 / 10.21%) are verified. The 17 five-year bars are now calibrated to the official ten-year totals; the split inside each decade is still estimated and sex-by-age is not shown |
 | 04 | Ethnic & Cultural Diversity | Chapter facts added: 142 caste/ethnic groups, 124 mother tongues, 10 religions, top groups (Census 2021) — Conceptual cultural scene and editorial framing | Census tables for caste/ethnicity, mother tongue and religion with definitions and year |
 | 05 | Urbanization | Chapter facts added: 66.17% urban-municipality population, urban density 373/km² (Census 2021) — Procedural city-scape illustration | Census urban/rural classification, municipality time series and settlement boundaries |
 | 06 | Migration | Existing qualitative migration scene retained | Origin-destination matrices, internal migration definitions and international migration measures |
@@ -44,3 +44,18 @@ Checked against NSO/CBS and UN publications and press coverage of them, found by
 | Households and size | Confirmed: 6,666,937 households; size 4.37 (2011: 4.88) |
 | Remittances about 23% of GDP (2022) | Not re-verified in this pass |
 | Pyramid bands beyond broad groups | Still schematic by design |
+
+## Production-expansion verification
+
+| Item | Result |
+|---|---|
+| Census history 1981-2021, 7 provinces and 77 districts | Added from CBS tables (CityPopulation.de reproduction). All 385 district values sum to their province totals, and provinces sum to the national total, in all five census years (tested) |
+| Annual growth formula | ln ratio over exact census-date interval reproduces published rates: national 0.92%, Bhaktapur 3.35%, Ramechhap -1.67%, Chitwan 2.07%, Lumbini 1.24% |
+| District density and sex ratio (77) | Transcribed from the published NSO table. Implied areas (population / density) match published province areas within 0.2% for Koshi, Madhesh, Bagmati and Sudurpashchim. Sex ratios fall between 81.4 and 129.4 |
+| Province density and sex ratio | Transcribed; densities agree with population / area |
+| Official ten-year age totals (2021) | 0-9 5,205,710 ... 80+ 287,523; sum 29,164,578. Used to calibrate the five-year bars |
+| Absent population 2001 / 2011 / 2021 | 762,181 / 1,921,494 / 2,190,592 confirmed. 2021 sex split 1,799,675 men (82.2%) and 390,917 women. Headline total excluding absentees 29,164,578; including 31,355,170 |
+| Destination shares 2021 | India 34% confirmed in two independent summaries. Middle East 36.7%, ASEAN 9.1%, other Asia 5.7% come from one researcher's summary of NSO tables: confirm against NSO Table 19. Remainder (14.5%) is computed |
+| Place of birth 2021 | Same local unit 20,117,395; other local unit in same district 2,612,713; other district 5,690,225; other country 734,663 (CityPopulation.de reproduction of CBS) |
+| Projection assumptions | Totals 30.51M / 31.80M / 34.64M (2030/2035/2050); TFR 1.86 / 1.81 / 1.73; age shares for 2030 and 2048 from UN WPP 2024 reproductions (PopulationPyramid.net, Worldometer). Two sources gave different median ages for 2030, so median age is not shown |
+| Remittances (about 23% of GDP) | A press summary gives 22.7% for FY2023 and 25.5% for FY2015/16; the project's rounded 23% label remains unverified against the central bank |
